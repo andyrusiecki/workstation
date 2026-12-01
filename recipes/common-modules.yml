@@ -39,6 +39,7 @@ modules:
         - age
         - cargo
         - claude-code
+        - clippy
         - code
         - git-delta
         - git-lfs
@@ -54,6 +55,7 @@ modules:
         - php
         - rust
         - rust-src
+        - rustfmt
 
         # Terminal and shells
         - fish
