@@ -114,7 +114,6 @@ modules:
         - nextcloud-client
         - tailscale
         - unrar
-        - https://anoma.ly/hex/download/linux-x64-rpm # Hex
 
     remove:
       packages:
