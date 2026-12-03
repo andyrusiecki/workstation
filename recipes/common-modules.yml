@@ -235,7 +235,7 @@ modules:
           - org.gnome.font-viewer
           - org.gnome.gitlab.somas.Apostrophe
 
-  # Required for future EACv2 support
+  # Required for EACv2 support
   - type: kargs
     kargs:
       - intel_iommu=on
