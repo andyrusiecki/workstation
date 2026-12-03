@@ -4,8 +4,7 @@ set -euo pipefail
 
 root=$(mktemp -d)
 
-#install_dir="/usr/bin"
-install_dir="./test-install"
+install_dir="/usr/bin"
 
 # prepare the download URL
 repo="starship/starship"
