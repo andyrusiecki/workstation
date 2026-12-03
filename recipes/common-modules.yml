@@ -240,6 +240,7 @@ modules:
     kargs:
       - intel_iommu=on
       - iommu.passthrough=0
+      - lockdown=integrity
       - sysctl.kernel.kexec_load_disabled=1
 
   # Required to change plymouth theme watermark
