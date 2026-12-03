@@ -29,7 +29,7 @@ modules:
       files:
         - 1password.repo # 1password
         - claude-code.repo # claude code
-        - https://pkg.cloudflareclient.com/cloudflare-warp.repo # cloudflare one (formerly warp)
+        - cloudflare-warp.repo # cloudflare one (formerly warp) locked to Fedora 44 (can swap to url once Fedora 45 repo exists: https://pkg.cloudflareclient.com/cloudflare-warp.repo)
         - https://cli.github.com/packages/rpm/gh-cli.repo # github cli
         - google-chrome.repo # google chrome
         - https://kubecolor.github.io/packages/rpm/kubecolor.repo # kubecolor
