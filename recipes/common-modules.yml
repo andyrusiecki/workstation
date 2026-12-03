@@ -154,9 +154,7 @@ modules:
       - "curl -sS https://starship.rs/install.sh | sh -s -- -y --bin-dir /usr/bin" # install starship
     scripts:
       - appimages.sh
-      - claude-desktop-experimental.sh
       - docker-credential-helpers.sh
-      - google-workspace-cli.sh
       - granola.sh
       - jolt.sh
       - kubetui.sh
@@ -164,7 +162,6 @@ modules:
       - ms-fonts.sh
       - nix.sh
       - onepassword-afterinstall.sh
-      - openwhispr.sh
       - sops.sh
 
   - type: systemd
