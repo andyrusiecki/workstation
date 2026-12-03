@@ -21,6 +21,7 @@ modules:
 
       keys:
         - https://downloads.1password.com/linux/keys/1password.asc # 1password
+        - https://pkg.cloudflareclient.com/pubkey.gpg # cloudflare
         - https://cli.github.com/packages/githubcli-archive-keyring.asc # github cli
         - https://dl.google.com/linux/linux_signing_key.pub # google chrome
         - https://packages.microsoft.com/keys/microsoft.asc # vscode
@@ -28,6 +29,7 @@ modules:
       files:
         - 1password.repo # 1password
         - claude-code.repo # claude code
+        - https://pkg.cloudflareclient.com/cloudflare-warp.repo # cloudflare one (formerly warp)
         - https://cli.github.com/packages/rpm/gh-cli.repo # github cli
         - google-chrome.repo # google chrome
         - https://kubecolor.github.io/packages/rpm/kubecolor.repo # kubecolor
@@ -110,6 +112,7 @@ modules:
         - 1password-cli
         - cabextract
         - chezmoi
+        - cloudflare-warp
         - fuse-libs
         - nextcloud-client
         - tailscale
@@ -151,7 +154,6 @@ modules:
   - type: script
     snippets:
       - "rm -r /etc/skel/.config/mozilla" # removing default firefox config
-      - "curl -sS https://starship.rs/install.sh | sh -s -- -y --bin-dir /usr/bin" # install starship
     scripts:
       - appimages.sh
       - docker-credential-helpers.sh
@@ -163,6 +165,7 @@ modules:
       - nix.sh
       - onepassword-afterinstall.sh
       - sops.sh
+      - starship.sh
 
   - type: systemd
     system:

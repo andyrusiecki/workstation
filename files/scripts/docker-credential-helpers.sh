@@ -29,6 +29,8 @@ do
   download_file="docker-credential-${helper}-${version}.$(uname -s | tr '[:upper:]' '[:lower:]')-${arch}"
   download_url="https://github.com/${repo}/releases/download/${version}/${download_file}"
 
+  echo "Installing docker-credential-${helper} @ ${version} from ${download_url}"
+
   curl -L -o $root/docker-credential-${helper} $download_url
   install -Dm 755 $root/docker-credential-${helper} -t "$install_dir"
 done

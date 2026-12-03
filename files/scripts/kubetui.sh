@@ -13,6 +13,8 @@ version=$(curl -L -s -H 'Accept: application/json' https://github.com/${repo}/re
 download_file="kubetui-x86_64-unknown-linux-gnu"
 download_url="https://github.com/${repo}/releases/download/${version}/${download_file}"
 
+echo "Installing kubetui @ ${version} from ${download_url}"
+
 curl -L -o $root/kubetui $download_url
 install -Dm 755 $root/kubetui -t "$install_dir"
 

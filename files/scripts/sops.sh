@@ -20,6 +20,8 @@ version=$(curl -L -s -H 'Accept: application/json' https://github.com/${repo}/re
 download_file="sops-${version}.$(uname -s | tr '[:upper:]' '[:lower:]').${arch}"
 download_url="https://github.com/${repo}/releases/download/${version}/${download_file}"
 
+echo "Installing sops @ ${version} from ${download_url}"
+
 curl -L -o $root/sops $download_url
 install -Dm 755 $root/sops -t "$install_dir"
 
@@ -29,6 +31,8 @@ version=$(curl -L -s -H 'Accept: application/json' https://github.com/${repo}/re
 
 download_file="ssh-to-age.$(uname -s | tr '[:upper:]' '[:lower:]')-${arch}"
 download_url="https://github.com/${repo}/releases/download/${version}/${download_file}"
+
+echo "Installing ssh-to-age @ ${version} from ${download_url}"
 
 curl -L -o $root/ssh-to-age $download_url
 install -Dm 755 $root/ssh-to-age -t "$install_dir"

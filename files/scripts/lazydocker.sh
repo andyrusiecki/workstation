@@ -23,6 +23,8 @@ version=$(curl -L -s -H 'Accept: application/json' https://github.com/${repo}/re
 download_file="lazydocker_${version//v/}_$(uname -s)_${arch}.tar.gz"
 download_url="https://github.com/${repo}/releases/download/${version}/${download_file}"
 
+echo "Installing lazydocker @ ${version} from ${download_url}"
+
 (
     cd $root
     curl -L -o lazydocker.tar.gz $download_url
