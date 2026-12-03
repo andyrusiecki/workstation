@@ -238,6 +238,8 @@ modules:
   # Required for future EACv2 support
   - type: kargs
     kargs:
+      - intel_iommu=on
+      - iommu.passthrough=0
       - sysctl.kernel.kexec_load_disabled=1
 
   # Required to change plymouth theme watermark
