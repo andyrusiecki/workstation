@@ -1,2 +1,5 @@
 # Desktop - blocking onboard bluetooth for ASUS x470i
 SUBSYSTEM=="usb", ATTRS{idVendor}=="0b05", ATTRS{idProduct}=="185c", ATTR{authorized}="0"
+
+# Desktop - blocking autosuspend for RTL8761BU bluetooth usb adapter
+ACTION=="bind", SUBSYSTEM=="usb", DRIVER=="btusb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="a729", RUN+="/bin/sh -c '\''echo on > /sys$env{DEVPATH}/../power/control'\''"
