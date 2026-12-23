@@ -207,13 +207,13 @@ modules:
           - org.signal.Signal
           - us.zoom.Zoom
 
-  # Required for EACv2 support
   - type: kargs
     kargs:
-      - intel_iommu=on
-      - iommu.passthrough=0
-      - lockdown=integrity
-      - sysctl.kernel.kexec_load_disabled=1
+      - intel_iommu=on # EACv2 support
+      - iommu.passthrough=0 # EACv2 support
+      - lockdown=integrity # EACv2 support
+      - sysctl.kernel.kexec_load_disabled=1 # EACv2 support
+      - firmware_class.path=/etc/firmware
 
   # Required to change plymouth theme watermark
   # move to other recipes if changing kernel modules or other plymouth settings
